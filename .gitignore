@@ -1,7 +1,23 @@
-node_modules
-.next
+﻿*.log
 .DS_Store
-yarn-error.log
-dist
-examples
-packages
+.next/
+out/
+node_modules/
+.env*.local
+.vercel
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Node / Web
+node_modules/
+.next/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Others
+.env
