@@ -1,22 +1,61 @@
-# [Nextra Docs](https://nextra.vercel.app)
+﻿# EMI Portal Documentation
 
-_Warning: this project is not production ready, API might change without notice._
+Documentation site built with [Nextra](https://nextra.site).
 
-[![](https://vercel.com/button)](https://vercel.com/import/git?s=https%3A%2F%2Fgithub.com%2Fshuding%2Fnextra&c=1)
+##  Quick Start
 
-**Nextra** is a [Next.js](https://nextjs.org) and [MDX](https://mdxjs.com) powered, no-code site generator.
+\\\ash
+# Install dependencies
+npm install
 
-![](/public/demo.png)
+# Start development server
+npm run dev
 
-## Development
+# Build for production
+npm run build
 
-The code of Nextra is under the [`core`](https://github.com/shuding/nextra/tree/core) branch.
+# Preview production build
+npm start
+\\\
 
-## Themes
+##  Deployment
 
-- [nextra-theme-docs](https://github.com/vercel/swr-site) ([demo](https://swr.vercel.app))
-- [nextra-theme-blog](https://github.com/shuding/site) ([demo](https://shud.in))
+### Vercel (Recommended)
+1. Push to GitHub
+2. Import project in Vercel
+3. Deploy automatically
 
----
+### Netlify
+1. Build command: \
+pm run build\
+2. Publish directory: \out\
 
-Created by [@shuding](https://github.com/shuding) and [@pacocoursey](https://github.com/pacocoursey) at [Vercel](https://vercel.com). Released under the MIT license.
+### GitHub Pages
+\\\ash
+npm run build
+# Upload the 'out' folder to gh-pages branch
+\\\
+
+##  Structure
+
+- \pages/\ - Documentation pages (MDX files)
+- \pages/_meta.json\ - Navigation configuration
+- \	heme.config.jsx\ - Theme customization
+- \public/\ - Static assets
+
+##  Features
+
+-  MDX support
+-  Full-text search
+-  Syntax highlighting
+-  Mobile responsive
+-  Dark mode (optional)
+-  Auto-generated sidebar
+
+##  Documentation Categories
+
+- **Guides** - Quick starts and tutorials
+- **Architecture** - Design patterns and system architecture
+- **Deployment** - Deployment guides for different environments
+- **Migration** - Migration and upgrade guides
+- **Optimization** - Performance optimization strategies
